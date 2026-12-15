@@ -485,4 +485,4 @@ script/             build_and_run.sh
 
 ## Lizenz
 
-Licensed under the [Apache License 2.0](LICENSE).
+Privates Forschungs- und Schulungsprojekt. Für die eigenen Beiträge gilt die [MIT-Lizenz](LICENSE).
